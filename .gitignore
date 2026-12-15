@@ -1,0 +1,16 @@
+# Credentials
+*.json
+.env
+gcp_credentials/
+
+# Jupyter notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# IDE
+.vscode/
