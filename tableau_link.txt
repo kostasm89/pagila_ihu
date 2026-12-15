@@ -1,0 +1,9 @@
+PAGILA CAPSTONE PROJECT
+
+Tableau Public Dashboard
+
+Title: Pagila - Revenue and Customer Analytics
+
+URL:
+
+https://public.tableau.com/app/profile/konstantinos.michalopoulos/viz/Pagila-RevenueandCustomerAnalytics/PagilaRevenueandCustomerDashboard
